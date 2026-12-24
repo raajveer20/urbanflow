@@ -1,0 +1,363 @@
+{
+  "generatedAt": "2026-12-24T03:02:16.860Z",
+  "durationMinutes": 5,
+  "densityVpm": 3,
+  "densityLabel": "Normal",
+  "bestFixedConfig": {
+    "greenDuration": 20,
+    "greenWave": true,
+    "offsetLabel": "Green wave"
+  },
+  "scenarios": [
+    {
+      "scenarioId": "balanced",
+      "scenarioLabel": "Balanced",
+      "seedLabel": "3 seeds",
+      "seeds": [
+        203112,
+        203113,
+        203114
+      ],
+      "fixed": {
+        "avgJourneyTime": 66.46949698086762,
+        "avgQueue": 28.98426217366863,
+        "totalCompleted": 116
+      },
+      "smart": {
+        "avgJourneyTime": 70.10354540197069,
+        "avgQueue": 30.962476084672556,
+        "totalCompleted": 111
+      },
+      "pctChange": {
+        "journeyPct": 5.4672422481985805,
+        "queuePct": 6.825131166530357,
+        "completedPct": -4.310344827586207
+      },
+      "outcome": "worse"
+    },
+    {
+      "scenarioId": "ns_heavy",
+      "scenarioLabel": "North-South heavy",
+      "seedLabel": "3 seeds",
+      "seeds": [
+        203112,
+        203113,
+        203114
+      ],
+      "fixed": {
+        "avgJourneyTime": 71.42004994575886,
+        "avgQueue": 39.342220576432716,
+        "totalCompleted": 93.33333333333333
+      },
+      "smart": {
+        "avgJourneyTime": 78.78350728877825,
+        "avgQueue": 36.20113559217077,
+        "totalCompleted": 104
+      },
+      "pctChange": {
+        "journeyPct": 10.310070279440705,
+        "queuePct": -7.9840053211016695,
+        "completedPct": 11.428571428571434
+      },
+      "outcome": "worse"
+    },
+    {
+      "scenarioId": "ew_heavy",
+      "scenarioLabel": "East-West heavy",
+      "seedLabel": "3 seeds",
+      "seeds": [
+        203112,
+        203113,
+        203114
+      ],
+      "fixed": {
+        "avgJourneyTime": 82.10240932357009,
+        "avgQueue": 42.886502499532945,
+        "totalCompleted": 88.33333333333333
+      },
+      "smart": {
+        "avgJourneyTime": 80.6652771647855,
+        "avgQueue": 34.97932481638841,
+        "totalCompleted": 104
+      },
+      "pctChange": {
+        "journeyPct": -1.7504141116258551,
+        "queuePct": -18.437450531739316,
+        "completedPct": 17.73584905660378
+      },
+      "outcome": "equal"
+    },
+    {
+      "scenarioId": "corridor_surge",
+      "scenarioLabel": "Single corridor surge",
+      "seedLabel": "3 seeds",
+      "seeds": [
+        203112,
+        203113,
+        203114
+      ],
+      "fixed": {
+        "avgJourneyTime": 75.28988021083113,
+        "avgQueue": 41.66604949700264,
+        "totalCompleted": 92
+      },
+      "smart": {
+        "avgJourneyTime": 75.37574530464514,
+        "avgQueue": 41.6883910386922,
+        "totalCompleted": 90.66666666666667
+      },
+      "pctChange": {
+        "journeyPct": 0.11404599605360356,
+        "queuePct": 0.05362049428557073,
+        "completedPct": -1.4492753623188355
+      },
+      "outcome": "equal"
+    },
+    {
+      "scenarioId": "event_exit",
+      "scenarioLabel": "Event exit",
+      "seedLabel": "3 seeds",
+      "seeds": [
+        203112,
+        203113,
+        203114
+      ],
+      "fixed": {
+        "avgJourneyTime": 67.76437399980271,
+        "avgQueue": 32.66641979879925,
+        "totalCompleted": 116.66666666666667
+      },
+      "smart": {
+        "avgJourneyTime": 66.13238359417176,
+        "avgQueue": 29.592914892300882,
+        "totalCompleted": 120.33333333333333
+      },
+      "pctChange": {
+        "journeyPct": -2.4083309699514226,
+        "queuePct": -9.408759592966904,
+        "completedPct": 3.142857142857135
+      },
+      "outcome": "better"
+    },
+    {
+      "scenarioId": "random",
+      "scenarioLabel": "Random mix #1",
+      "seedLabel": "seed 203213",
+      "seeds": [
+        203213
+      ],
+      "fixed": {
+        "avgJourneyTime": 80.50492739727086,
+        "avgQueue": 43.63506758007357,
+        "totalCompleted": 90
+      },
+      "smart": {
+        "avgJourneyTime": 65.45869852941972,
+        "avgQueue": 40.63303092019547,
+        "totalCompleted": 86
+      },
+      "pctChange": {
+        "journeyPct": -18.689823535399167,
+        "queuePct": -6.8798716866179594,
+        "completedPct": -4.444444444444445
+      },
+      "outcome": "better"
+    },
+    {
+      "scenarioId": "random",
+      "scenarioLabel": "Random mix #2",
+      "seedLabel": "seed 203214",
+      "seeds": [
+        203214
+      ],
+      "fixed": {
+        "avgJourneyTime": 75.4095404494499,
+        "avgQueue": 36.38715052767614,
+        "totalCompleted": 106
+      },
+      "smart": {
+        "avgJourneyTime": 72.79880104167786,
+        "avgQueue": 32.11460840584743,
+        "totalCompleted": 113
+      },
+      "pctChange": {
+        "journeyPct": -3.4620810473207024,
+        "queuePct": -11.741898059808255,
+        "completedPct": 6.60377358490566
+      },
+      "outcome": "better"
+    },
+    {
+      "scenarioId": "random",
+      "scenarioLabel": "Random mix #3",
+      "seedLabel": "seed 203215",
+      "seeds": [
+        203215
+      ],
+      "fixed": {
+        "avgJourneyTime": 81.89306455697191,
+        "avgQueue": 42.39714867616641,
+        "totalCompleted": 99
+      },
+      "smart": {
+        "avgJourneyTime": 74.0627413333416,
+        "avgQueue": 40.97370857248245,
+        "totalCompleted": 95
+      },
+      "pctChange": {
+        "journeyPct": -9.561643914525693,
+        "queuePct": -3.357395834697126,
+        "completedPct": -4.040404040404041
+      },
+      "outcome": "better"
+    },
+    {
+      "scenarioId": "random",
+      "scenarioLabel": "Random mix #4",
+      "seedLabel": "seed 203216",
+      "seeds": [
+        203216
+      ],
+      "fixed": {
+        "avgJourneyTime": 77.11100571429732,
+        "avgQueue": 43.36382151452997,
+        "totalCompleted": 88
+      },
+      "smart": {
+        "avgJourneyTime": 70.52625696203565,
+        "avgQueue": 38.04999074245083,
+        "totalCompleted": 97
+      },
+      "pctChange": {
+        "journeyPct": -8.539311206313032,
+        "queuePct": -12.254064762946745,
+        "completedPct": 10.227272727272728
+      },
+      "outcome": "better"
+    },
+    {
+      "scenarioId": "random",
+      "scenarioLabel": "Random mix #5",
+      "seedLabel": "seed 203217",
+      "seeds": [
+        203217
+      ],
+      "fixed": {
+        "avgJourneyTime": 69.15518936171408,
+        "avgQueue": 29.67172745787524,
+        "totalCompleted": 114
+      },
+      "smart": {
+        "avgJourneyTime": 62.32635250000851,
+        "avgQueue": 31.930383262355445,
+        "totalCompleted": 100
+      },
+      "pctChange": {
+        "journeyPct": -9.87465571959835,
+        "queuePct": 7.612147987294657,
+        "completedPct": -12.280701754385964
+      },
+      "outcome": "better"
+    }
+  ],
+  "summary": {
+    "totalScenarios": 10,
+    "betterCount": 6,
+    "equalCount": 2,
+    "worseCount": 2,
+    "tolerancePct": 2
+  },
+  "ambulanceTest": {
+    "generatedAt": "2026-12-24T03:02:16.858Z",
+    "seed": 203112,
+    "scenarioId": "balanced",
+    "densityVpm": 3,
+    "densityLabel": "Normal",
+    "durationMinutes": 10,
+    "eventsCount": 10,
+    "fixed": {
+      "avg": 110.54000000002793,
+      "best": 23.600000000015456,
+      "worst": 219.2500000000781,
+      "count": 5,
+      "trips": [
+        {
+          "id": "AMB_2",
+          "spawnTime": 75,
+          "exitTime": 150.09999999999988,
+          "travelTime": 75.09999999999988,
+          "manual": true
+        },
+        {
+          "id": "AMB_1",
+          "spawnTime": 35,
+          "exitTime": 166.8500000000037,
+          "travelTime": 131.8500000000037,
+          "manual": true
+        },
+        {
+          "id": "AMB_5",
+          "spawnTime": 195,
+          "exitTime": 218.60000000001546,
+          "travelTime": 23.600000000015456,
+          "manual": true
+        },
+        {
+          "id": "AMB_6",
+          "spawnTime": 235,
+          "exitTime": 337.90000000004255,
+          "travelTime": 102.90000000004255,
+          "manual": true
+        },
+        {
+          "id": "AMB_7",
+          "spawnTime": 275,
+          "exitTime": 494.2500000000781,
+          "travelTime": 219.2500000000781,
+          "manual": true
+        }
+      ]
+    },
+    "smart": {
+      "avg": 46.76250000000762,
+      "best": 22.099999999996626,
+      "worst": 57.05000000003213,
+      "count": 4,
+      "trips": [
+        {
+          "id": "AMB_1",
+          "spawnTime": 35,
+          "exitTime": 87.29999999999718,
+          "travelTime": 52.29999999999718,
+          "manual": true
+        },
+        {
+          "id": "AMB_2",
+          "spawnTime": 75,
+          "exitTime": 97.09999999999663,
+          "travelTime": 22.099999999996626,
+          "manual": true
+        },
+        {
+          "id": "AMB_3",
+          "spawnTime": 115,
+          "exitTime": 170.60000000000454,
+          "travelTime": 55.60000000000454,
+          "manual": true
+        },
+        {
+          "id": "AMB_6",
+          "spawnTime": 235,
+          "exitTime": 292.0500000000321,
+          "travelTime": 57.05000000003213,
+          "manual": true
+        }
+      ]
+    },
+    "improvementPct": {
+      "avg": 57.6963090284098,
+      "best": 6.3559322034654535,
+      "worst": 73.97947548460124
+    }
+  }
+}
